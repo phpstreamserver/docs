@@ -4,7 +4,7 @@ This repository contains the source for the PHPStreamServer documentation websit
 
 ## Requirements
 
-- Node.js 20 or later
+- Node.js 22 or later
 - npm
 - GNU Make (optional, for the `make` commands)
 
