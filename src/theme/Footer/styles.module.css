@@ -35,6 +35,12 @@
   transition: color 150ms ease-out;
 }
 
+.socialLink:focus-visible,
+.footerLink:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
 .socialLink:hover,
 .footerLink:hover {
   color: var(--footer-hover-color);

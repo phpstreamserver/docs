@@ -69,7 +69,7 @@ div.theme-announcement-bar a:hover {
 
 div.theme-announcement-bar .close {
   color: var(--phpss-announcement-text);
-  opacity: 0.60;
+  opacity: 0.8;
   transition: opacity var(--ifm-transition-fast);
 }
 

@@ -106,7 +106,7 @@ export default function LandingPage() {
                 <header className={`${styles.heroBanner} py-12 lg:py-22`}>
                     <div className={styles.heroGrid} aria-hidden="true" />
                     <div className="container">
-                        <LogoImg alt="PHPStreamServer" className={`${styles.heroLogo} mb-6`} />
+                        <LogoImg role="img" aria-label="PHPStreamServer" className={`${styles.heroLogo} mb-6`} />
                         <div className="grid grid-cols-1 xl:grid-cols-12 gap-9">
                             <div className={`${styles.heroContent} xl:col-span-7`}>
                                 <h1>Application server and process manager for modern PHP applications.</h1>
@@ -124,13 +124,13 @@ export default function LandingPage() {
                                 </div>
 
                                 <div className={`${styles.warning} my-6`}>
-                                    <TriangleAlert/>
+                                    <TriangleAlert className="shrink-0" aria-hidden="true" />
                                     <div>
                                         <b>Preview:</b> PHPStreamServer is currently in development and is not yet production-ready.
                                     </div>
                                 </div>
 
-                                <div className="flex justify-center sm:justify-start gap-5 my-6">
+                                <div className="flex flex-wrap justify-center sm:justify-start gap-4 sm:gap-5 my-6">
                                     <Link className={styles.primaryButton} to="/docs/general/">
                                         Get Started
                                     </Link>
@@ -182,18 +182,18 @@ export default function LandingPage() {
                                 <div className="mb-6">Install PHPStreamServer and start a simple HTTP server with the following minimal configuration.</div>
 
                                 <div className={`${styles.commandStep} mb-6`}>
-                                <div className="font-semibold leading-none mb-2">Install via Composer</div>
+                                    <h3>Install via Composer</h3>
                                     <CodeBlock language="bash">{`composer require phpstreamserver/http-server`}</CodeBlock>
                                 </div>
 
                                 <div className={`${styles.commandStep} mb-6`}>
-                                    <div className="font-semibold leading-none mb-2">Start the server</div>
+                                    <h3>Start the server</h3>
                                     <CodeBlock language="bash">{`php server.php start`}</CodeBlock>
                                 </div>
 
                                 <Link className={styles.readDocButton} to="/docs/general/">
                                     View Documentation
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
+                                    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
                                     <path d="M3 10h13" />
                                     <path d="M11 5l5 5-5 5" />
                                 </svg>

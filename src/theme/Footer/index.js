@@ -38,16 +38,16 @@ export default function Footer() {
     <footer className={styles.footer}>
       <div className="container">
         <div className="flex flex-col lg:flex-row gap-10 lg:gap-20 py-6 lg:py-8">
-          <div className={`${styles.brand} w-80 shrink-0`}>
-            <LogoImg alt="PHPStreamServer" className={`${styles.logo} mb-2 h-auto w-full`} />
+          <div className={`${styles.brand} w-full max-w-80 shrink-0`}>
+            <LogoImg role="img" aria-label="PHPStreamServer" className={`${styles.logo} mb-2 h-auto w-full`} />
             <p className="mb-4">
               Application server and process manager for modern PHP applications.
             </p>
             <div className="flex items-center gap-3">
-              <Link className={styles.socialLink} href="https://github.com/phpstreamserver/phpstreamserver">
+              <Link className={styles.socialLink} aria-label="PHPStreamServer on GitHub" href="https://github.com/phpstreamserver/phpstreamserver">
                 <GithubImg aria-hidden="true" className={styles.socialIcon} />
               </Link>
-              <Link className={styles.socialLink} href="mailto:anton.z@live.com">
+              <Link className={styles.socialLink} aria-label="Email PHPStreamServer" href="mailto:anton.z@live.com">
                 <Mail aria-hidden="true" className={styles.socialIcon} />
               </Link>
               {!disableSwitch && (
@@ -59,7 +59,7 @@ export default function Footer() {
             </div>
           </div>
 
-          <nav className="flex flex-row flex-wrap gap-10 lg:gap-20">
+          <nav aria-label="Footer" className="flex flex-row flex-wrap gap-10 lg:gap-20">
             {linkGroups.map((group) => (
               <div key={group.title} className="shrink-0">
                 <div className={styles.linkTitle}>

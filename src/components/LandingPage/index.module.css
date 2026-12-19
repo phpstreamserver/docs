@@ -212,10 +212,23 @@
     text-decoration: none;
 }
 
+.primaryButton:focus-visible,
+.secondaryButton:focus-visible,
+.readDocButton:focus-visible,
+.heroDescription a:focus-visible {
+    outline: 2px solid var(--page-accent);
+    outline-offset: 2px;
+}
+
 .readDocButton {
     @apply shadow-none hover:shadow-none hover:no-underline;
     padding-inline: 0;
+    color: var(--page-accent-dark);
     font-size: 1.05em;
+}
+
+:global([data-theme='dark']) .readDocButton {
+    color: var(--page-accent);
 }
 
 .readDocButton svg {
@@ -465,7 +478,6 @@
 
 .faqAnswer {
     @apply px-4 pb-4;
-    padding: 0 1.1rem 1rem;
     color: var(--page-muted);
     font-size: 0.94rem;
     line-height: 1.65;
@@ -476,8 +488,14 @@
     border-top: 1px solid var(--page-border);
 }
 
+.commandStep h3 {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+}
+
 .commandStep :global(.theme-code-block) {
     margin: 0;
+    border: 1px solid var(--page-border);
 }
 
 .commandStep :global(.theme-code-block) pre {
@@ -492,6 +510,7 @@
     min-width: 0;
     overflow: hidden;
     background: var(--page-surface);
+    border: 1px solid var(--page-border);
     @apply rounded-xl shadow-xl;
 }
 
@@ -508,12 +527,13 @@
     padding: 0 1rem;
     color: var(--page-muted);
     background: rgb(246, 248, 250);
+    border-bottom: 1px solid var(--page-border);
     font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-    font-size: 0.7rem;
+    font-size: 0.8125rem;
 }
 
 :global([data-theme='dark']) .editorHeader {
-    background: rgb(40, 42, 54);;
+    background: rgb(40, 42, 54);
 }
 
 .controls {
@@ -543,9 +563,21 @@
 @media (prefers-reduced-motion: reduce) {
     .primaryButton,
     .secondaryButton,
-    .secondaryButton svg,
+    .readDocButton,
+    .readDocButton svg,
+    .featureCard,
+    .featureWatermark,
     .faqItem,
     .faqQuestion svg {
         transition: none;
+    }
+
+    .featureCard:hover,
+    .readDocButton:hover svg {
+        transform: none;
+    }
+
+    .featureCard:hover .featureWatermark {
+        transform: rotate(-8deg);
     }
 }
